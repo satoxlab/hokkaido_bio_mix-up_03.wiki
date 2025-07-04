@@ -10,7 +10,7 @@
 </p>
 
 * 開催場所：　
-  - 調整中
+  - 北海道大学（詳細は調整中）
 * 開催責任者：　
   - [中野亮平](https://researchmap.jp/rtnakano)　（北海道大学大学院理学研究院）
   - [礒田玲華](https://researchmap.jp/reika-isoda)　（産業総合研究所 バイオものづくり研究センター）
