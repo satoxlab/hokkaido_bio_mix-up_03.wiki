@@ -42,6 +42,7 @@
 ## 共催
 - [NPO法人日本バイオインフォマティクス学会](https://www.jsbi.org/)
 - [横河電機株式会社](https://www.yokogawa.co.jp/)
+- [タカラバイオ株式会社](https://www.takara-bio.co.jp/ja/index.html)
 - [株式会社フロンティア・サイエンス](http://www.frontier-science.co.jp/wp/)
 
 
