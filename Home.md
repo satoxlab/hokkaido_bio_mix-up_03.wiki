@@ -38,7 +38,7 @@
   - タカラバイオ株式会社
 
 ## 参加申し込み [締切: 2025/9/12（金）]
-[こちらのフォームに記入してください](http://bit.ly/3FXZ0dR)
+[こちらのフォームに記入してください](https://docs.google.com/forms/d/1dYpZePuI04-IAIUFGcGGPaSYEZvTYpQ6keeCZ3S7W_U/)
 
 ## 共催
 - [NPO法人日本バイオインフォマティクス学会](https://www.jsbi.org/)
