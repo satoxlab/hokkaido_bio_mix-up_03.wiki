@@ -40,9 +40,9 @@
 ## 参加申し込み [締切: 2025/9/12（金）]
 [こちらのフォームに記入してください](http://bit.ly/3FXZ0dR)
 
-## 後援
 ## 共催
 - [NPO法人日本バイオインフォマティクス学会](https://www.jsbi.org/)
+## 協賛/出展
 - [横河電機株式会社](https://www.yokogawa.co.jp/)
 - [タカラバイオ株式会社](https://www.takara-bio.co.jp/ja/index.html)
 - [株式会社フロンティア・サイエンス](http://www.frontier-science.co.jp/wp/)
