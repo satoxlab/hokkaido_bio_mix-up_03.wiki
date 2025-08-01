@@ -10,7 +10,7 @@
 </p>
 
 * 開催場所：　
-  - 北海道大学農学部　W109
+  - 北海道大学農学部　W109　[アクセス](https://github.com/satoxlab/hokkaido_bio_mix-up_01/wiki/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9)
 * オーガナイザー：　
   - [中野亮平](https://researchmap.jp/rtnakano)　（北海道大学大学院理学研究院）
   - [礒田玲華](https://researchmap.jp/reika-isoda)　（産業総合研究所 バイオものづくり研究センター）
