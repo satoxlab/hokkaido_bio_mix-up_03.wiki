@@ -28,8 +28,8 @@
 
 ## プログラム概要
 - 特別講演
-  - [伊東潤平博士（東京大学)](https://sites.google.com/view/jumpeiito)
-  - [和多 和宏博士（北海道大学）](https://www2.sci.hokudai.ac.jp/faculty/researcher/kazuhiro-wada)
+  - [伊東潤平博士（東京大学)](https://sites.google.com/view/jumpeiito)「ウイルスの流行・進化の予測」
+  - [和多 和宏博士（北海道大学）](https://www2.sci.hokudai.ac.jp/faculty/researcher/kazuhiro-wada)「学習の個体差が生まれる神経分子基盤の理解を目指して」
 
 - 一般公演: 10題程度を予定
   - [藤岡 容一朗 博士（北海道大学大学院医学研究院）](https://researchmap.jp/y_fuji) 「イオンダイナミクス解析で紐解くウイルス侵入機構」
