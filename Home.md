@@ -48,7 +48,7 @@
 - ポスターセッション: 24題
 - テクニカルセミナー
   - 横河電機株式会社　「ナノデリバリー技術を基盤とした細胞内分子操作・解析技術の開発と応用」
-  - タカラバイオ株式会社
+  - タカラバイオ株式会社 「シングルセルRNA-Seq新技術のご紹介　革新的空間解析テクノロジーTrekker/Seekerのご紹介」
 
 ## 参加申し込み [締切: 2025/9/12（金）]
 [こちらのフォームに記入してください](https://docs.google.com/forms/d/e/1FAIpQLSeZsjRGQX-_B2EWUr9gg3rCxixSMbtB7hY3uufhHW0GB1UaCA/viewform?usp=dialog)
