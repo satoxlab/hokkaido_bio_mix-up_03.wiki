@@ -15,7 +15,7 @@
   - 北海道大学農学部　W109　[アクセス](https://github.com/satoxlab/hokkaido_bio_mix-up_03/wiki/アクセス)
 * オーガナイザー：　
   - [中野亮平](https://researchmap.jp/rtnakano)　（北海道大学大学院理学研究院）
-  - [礒田玲華](https://researchmap.jp/reika-isoda)　（産業総合研究所 バイオものづくり研究センター）
+  - [礒田玲華](https://researchmap.jp/reika-isoda)　（産業技術総合研究所 バイオものづくり研究センター）
   - [高橋晃平](https://researchmap.jp/KoheiTaka)　（JSPS特別研究員(PD); 北海道大学大学院工学研究院）
   - [前田智也](https://researchmap.jp/t0maeda)　（北海道大学大学院農学研究院）
   - [佐藤昌直](https://researchmap.jp/satox)　（北海道大学大学院農学研究院）[開催責任者]
